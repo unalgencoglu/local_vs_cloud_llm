@@ -23,4 +23,4 @@ for parca in akis:
     if parca.usage:
         cikis_token = parca.usage.completion_tokens
         
-print(f"\nTTFT: {ttft}, çıkış tokeni: {cikis_token}")
+print(f"\nTTFT: {ttft * 1000:.0f}, çıkış tokeni: {cikis_token}")
