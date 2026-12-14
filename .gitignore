@@ -7,3 +7,6 @@ __pycache__/
 *.env
 
 .vscode
+
+alistirma.py
+deneme.json

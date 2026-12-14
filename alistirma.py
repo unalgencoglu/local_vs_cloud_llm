@@ -1,5 +1,6 @@
 import numpy as np
 import pandas as pd
+import json, random
 
 """
 sicakliklar = np.array([0, 15, 30, 100])
@@ -226,16 +227,21 @@ inner_sonuc.pivot_table(index="isim", columns="ders", values="puan")
 
 print(inner_sonuc)"""
 
-""" MİNİ PROJE """
+def test(kullanici_sayisi):
+    sonuclar = [{"kullanici": i, "ttft_ms": random.randint(50, 9000)} for i in range(kullanici_sayisi)]
+    ort_ttft = sum(s["ttft_ms"] for s in sonuclar) / len(sonuclar)
+    print(f"{kullanici_sayisi} kullanıcı: ort. TTFT {ort_ttft:.0f} ms")
+    return {
+        "kullanici_sayisi": kullanici_sayisi,
+        "ort_ttft_ms": round(ort_ttft),
+        "detay": sonuclar
+    }
+    
+tum_testler = []
+for n in [1, 2, 4, 8]:
+    tum_testler.append(test(n))
+    
+kayit = {"donanim": "RTX4060", "testler": tum_testler}
 
-rng = np.random.default_rng(7)
-n = 500
-satis = pd.DataFrame({
-    "tarih":  pd.Timestamp("2026-11-01") + pd.to_timedelta(rng.integers(0, 30, n), unit="D"),
-    "sube":   rng.choice(["Kadıköy", "Beşiktaş", "Üsküdar"], n),
-    "urun":   rng.choice(["latte", "americano", "çay", "kurabiye"], n, p=[0.35, 0.25, 0.25, 0.15]),
-    "adet":   rng.integers(1, 5, n),
-    "puan":   rng.integers(1, 6, n).astype(float),
-})
-fiyat = pd.DataFrame({"urun": ["latte", "americano", "çay", "kurabiye"], "fiyat": [120, 100, 40, 60]})
-satis.loc[rng.choice(n, 40, replace=False), "puan"] = np.nan
+with open("deneme.json", "w", encoding="utf-8") as f:
+    json.dump(kayit, f, ensure_ascii=False, indent=2)

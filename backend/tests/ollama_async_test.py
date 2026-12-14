@@ -1,9 +1,9 @@
-import asyncio, json, time
+import json, time, asyncio
 from ollama import AsyncClient
 
 MODEL = "qwen3.5:9b"
 client = AsyncClient()
-SORU = "Yapay zeka nedir? 3 cümleyle anlat."
+SORU = "Yapay zeka nedir? 3 cümleyle anlat"
 
 async def tek_istek(kullanici_no):
     mesajlar = [{"role": "user", "content": SORU}]
@@ -14,7 +14,7 @@ async def tek_istek(kullanici_no):
         if ttft is None:
             ttft = time.perf_counter() - baslangic
         son_parca = parca
-        
+    
     return {
         "kullanici": kullanici_no,
         "ttft_ms": round(ttft * 1000),
@@ -32,10 +32,24 @@ async def test(kullanici_sayisi):
     ort_ttft = sum(s["ttft_ms"] for s in sonuclar) / len(sonuclar)
     
     print(f"{kullanici_sayisi} kullanıcı: toplam {toplam_hiz:.1f} token/s, ort. TTFT {ort_ttft:.0f} ms")
+    return{
+        "kullanici_sayisi": kullanici_sayisi,
+        "toplam_sure_sn": round(toplam_sure, 2),
+        "toplam_hiz": round(toplam_hiz, 1),
+        "ort_ttft_ms": round(ort_ttft),
+        "detay": sonuclar,
+    }
     
 async def main():
     await tek_istek(0)
+    
+    tum_testler = []
     for n in [1, 2, 4, 8]:
-        await test(n)
+        tum_testler.append(await test(n))
+        
+    kayit = {"donanim": "RTX 4060", "model": MODEL, "soru": SORU, "testler": tum_testler}
+    
+    with open("backend/results/concurrency.json", "w", encoding="utf-8") as f:
+        json.dump(kayit, f, ensure_ascii=False, indent=2)
         
 asyncio.run(main())

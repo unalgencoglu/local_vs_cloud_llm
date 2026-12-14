@@ -5,7 +5,7 @@ async def bekle(isim):
     await asyncio.sleep(2)
     print(f"{isim} bitti")
     
-async def ana():
+async def main():
     await asyncio.gather(
         bekle("Ali"),
         bekle("Ayşe"),
@@ -13,5 +13,5 @@ async def ana():
     )
     
 baslangic = time.perf_counter()
-asyncio.run(ana())
+asyncio.run(main())
 print(f"Toplam: {time.perf_counter() - baslangic:.1f} sn")

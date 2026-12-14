@@ -1,0 +1,114 @@
+{
+  "donanim": "RTX 4060",
+  "model": "qwen3.5:9b",
+  "soru": "Yapay zeka nedir? 3 cümleyle anlat",
+  "testler": [
+    {
+      "kullanici_sayisi": 1,
+      "toplam_sure_sn": 2.56,
+      "toplam_hız": 41.5,
+      "ort_ttft_ms": 59,
+      "detay": [
+        {
+          "kullanici": 0,
+          "ttft_ms": 59,
+          "cikis_token": 106
+        }
+      ]
+    },
+    {
+      "kullanici_sayisi": 2,
+      "toplam_sure_sn": 5.21,
+      "toplam_hız": 40.7,
+      "ort_ttft_ms": 1401,
+      "detay": [
+        {
+          "kullanici": 0,
+          "ttft_ms": 2716,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 1,
+          "ttft_ms": 86,
+          "cikis_token": 106
+        }
+      ]
+    },
+    {
+      "kullanici_sayisi": 4,
+      "toplam_sure_sn": 10.37,
+      "toplam_hız": 40.9,
+      "ort_ttft_ms": 3986,
+      "detay": [
+        {
+          "kullanici": 0,
+          "ttft_ms": 5290,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 1,
+          "ttft_ms": 86,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 2,
+          "ttft_ms": 2704,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 3,
+          "ttft_ms": 7862,
+          "cikis_token": 106
+        }
+      ]
+    },
+    {
+      "kullanici_sayisi": 8,
+      "toplam_sure_sn": 20.47,
+      "toplam_hız": 41.4,
+      "ort_ttft_ms": 9044,
+      "detay": [
+        {
+          "kullanici": 0,
+          "ttft_ms": 67,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 1,
+          "ttft_ms": 2681,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 2,
+          "ttft_ms": 7775,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 3,
+          "ttft_ms": 12883,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 4,
+          "ttft_ms": 10335,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 5,
+          "ttft_ms": 17963,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 6,
+          "ttft_ms": 5229,
+          "cikis_token": 106
+        },
+        {
+          "kullanici": 7,
+          "ttft_ms": 15422,
+          "cikis_token": 106
+        }
+      ]
+    }
+  ]
+}
