@@ -44,12 +44,12 @@ async def main():
     await tek_istek(0)
     
     tum_testler = []
-    for n in [1, 2, 4, 8]:
+    for n in [1, 4, 8, 16]:
         tum_testler.append(await test(n))
         
     kayit = {"donanim": "RTX 4060", "model": MODEL, "soru": SORU, "testler": tum_testler}
     
-    with open("backend/results/concurrency.json", "w", encoding="utf-8") as f:
+    with open("python-study/results/concurrency.json", "w", encoding="utf-8") as f:
         json.dump(kayit, f, ensure_ascii=False, indent=2)
         
 asyncio.run(main())
