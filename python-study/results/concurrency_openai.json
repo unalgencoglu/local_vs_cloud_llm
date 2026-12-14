@@ -1,0 +1,184 @@
+{
+  "donanim": "RTX 4060",
+  "model": "qwen3.5:9b",
+  "soru": "Yapay zeka nedir? 3 cümleyle anlat.",
+  "testler": [
+    {
+      "kullanici_sayisi": 1,
+      "toplam_sure_sn": 2.51,
+      "toplam_hiz": 41.4,
+      "ort_ttft_ms": 65,
+      "detay": [
+        {
+          "kullanici": 0,
+          "ttft_ms": 65,
+          "cikis_token": 104
+        }
+      ]
+    },
+    {
+      "kullanici_sayisi": 4,
+      "toplam_sure_sn": 10.02,
+      "toplam_hiz": 41.5,
+      "ort_ttft_ms": 3817,
+      "detay": [
+        {
+          "kullanici": 0,
+          "ttft_ms": 65,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 1,
+          "ttft_ms": 2565,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 2,
+          "ttft_ms": 5066,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 3,
+          "ttft_ms": 7571,
+          "cikis_token": 104
+        }
+      ]
+    },
+    {
+      "kullanici_sayisi": 8,
+      "toplam_sure_sn": 20.04,
+      "toplam_hiz": 41.5,
+      "ort_ttft_ms": 8828,
+      "detay": [
+        {
+          "kullanici": 0,
+          "ttft_ms": 77,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 1,
+          "ttft_ms": 2576,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 2,
+          "ttft_ms": 15073,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 3,
+          "ttft_ms": 5087,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 4,
+          "ttft_ms": 10073,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 5,
+          "ttft_ms": 17597,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 6,
+          "ttft_ms": 7571,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 7,
+          "ttft_ms": 12570,
+          "cikis_token": 104
+        }
+      ]
+    },
+    {
+      "kullanici_sayisi": 16,
+      "toplam_sure_sn": 40.2,
+      "toplam_hiz": 41.4,
+      "ort_ttft_ms": 18916,
+      "detay": [
+        {
+          "kullanici": 0,
+          "ttft_ms": 2597,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 1,
+          "ttft_ms": 97,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 2,
+          "ttft_ms": 5104,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 3,
+          "ttft_ms": 12627,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 4,
+          "ttft_ms": 10126,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 5,
+          "ttft_ms": 22703,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 6,
+          "ttft_ms": 15131,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 7,
+          "ttft_ms": 7626,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 8,
+          "ttft_ms": 20129,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 9,
+          "ttft_ms": 30243,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 10,
+          "ttft_ms": 25207,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 11,
+          "ttft_ms": 32741,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 12,
+          "ttft_ms": 27725,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 13,
+          "ttft_ms": 35241,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 14,
+          "ttft_ms": 37743,
+          "cikis_token": 104
+        },
+        {
+          "kullanici": 15,
+          "ttft_ms": 17624,
+          "cikis_token": 104
+        }
+      ]
+    }
+  ]
+}
