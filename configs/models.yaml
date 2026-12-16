@@ -1,0 +1,46 @@
+# Deney yapılandırması. Kod soruları/modelleri buradan okur; koda gömülmez.
+
+# Ortamlar: aynı kod, sadece base_url + api_key değişir.
+environments:
+  local:            # RTX 4060 / geliştirme
+    base_url: http://localhost:11434/v1
+    api_key_env: null          # Ollama anahtar istemez
+  cmf_ai_lab:       # DGX Spark (vLLM) — adres hocadan alınacak
+    base_url: null
+    api_key_env: CMF_API_KEY
+  evren:            # SSB EVREN, OpenAI uyumlu API
+    base_url_env: EVREN_BASE_URL
+    api_key_env: EVREN_API_KEY
+
+# Bütün modellerde ortak üretim ayarları
+generation:
+  temperature: 0
+  thinking: false              # düşünme modu sabit: kapalı
+  max_tokens: 512
+
+# Modeller. Kuantizasyon ve hash indirildikten sonra doldurulacak.
+models:
+  - id: qwen3.5-9b
+    env: local
+    name: qwen3.5:9b
+    step: hafif
+    quant: Q4_K_M
+    license: Apache-2.0
+  - id: gemma-4-31b-evren
+    env: evren
+    name: google/gemma-4-31b
+    step: orta-yogun
+    quant: null                # EVREN'de belirtilmemiş
+    license: Gemma
+  - id: glm-5.3-evren
+    env: evren
+    name: zai/glm-5.3-fp8
+    step: referans
+    quant: fp8
+    license: null
+  - id: deepseek-v4.1-flash-evren
+    env: evren
+    name: deepseek/deepseek-v4.1-flash
+    step: referans
+    quant: null
+    license: MIT
