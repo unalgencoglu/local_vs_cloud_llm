@@ -260,7 +260,7 @@ plt.savefig("deneme.png")
 plt.legend()
 plt.show()"""
 
-sonuclar = [
+"""sonuclar = [
     {"isim": "İsmet Paşa",           "gercek": True,  "model": True},
     {"isim": "Ali Fuat Paşa",        "gercek": True,  "model": False},
     {"isim": "Yakup Şevki Paşa",     "gercek": True,  "model": True},
@@ -288,4 +288,4 @@ disp = ConfusionMatrixDisplay(cm, display_labels=["Yapmadı", "Yaptı"])
 disp.plot(cmap="Blues")
 disp.ax_.set_xlabel("Model tahmini")
 disp.ax_.set_ylabel("Gerçek")
-plt.show()
+plt.show()"""
